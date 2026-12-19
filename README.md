@@ -2,7 +2,7 @@
 
 Étudiant en **Mastère Expert en Données Massives** chez **Decode**. Je construis des projets de bout en bout : collecte des données, transformation, modélisation, puis tableaux de bord qui répondent à des questions concrètes.
 
-<!-- 🎯 Je recherche : stage / alternance en data analyse ou analytics engineering, à partir de … -->
+
 📫 Me contacter : [LinkedIn](https://www.linkedin.com/in/boubacar-sidiki-dembele-b55069251/)
 
 ## 🛠️ Compétences
@@ -26,4 +26,4 @@
 ## 🎓 Formation
 
 - **Mastère Expert en Données Massives**, Decode (en cours) : ingénierie des données, IA et aide à la décision
-- **MIAGE**, Université Toulouse Capitole : parcours précédent (informatique de gestion, Java)
+- **MIAGE**, Université Toulouse Capitole : parcours précédent (methodes et informatiques appliquées des entreprises)
