@@ -9,9 +9,10 @@
 
 | Domaine | Outils |
 |---------|--------|
-| Langages | SQL, Python (pandas) |
+| Langages | SQL, Python (pandas), Java |
 | Transformation et modélisation | dbt, Dataiku, DuckDB, Snowflake, schéma en étoile |
 | Data visualisation | Power BI, Tableau, Streamlit |
+| Microsoft Power Platform | Power BI, Power Automate, Power Apps |
 | Méthodes | Git, tests de qualité des données, documentation |
 
 ## 📂 Projets
@@ -25,4 +26,4 @@
 ## 🎓 Formation
 
 - **Mastère Expert en Données Massives**, Decode (en cours) : ingénierie des données, IA et aide à la décision
-- **Université Toulouse Capitole** : parcours précédent
+- **MIAGE**, Université Toulouse Capitole : parcours précédent (informatique de gestion, Java)
