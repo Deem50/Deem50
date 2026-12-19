@@ -1,9 +1,9 @@
 # Bonjour, je suis Boubacar Dembele 👋
 
-Étudiant en data à l'**Université Toulouse Capitole**. Je construis des projets de bout en bout : collecte des données, transformation, modélisation, puis tableaux de bord qui répondent à des questions concrètes.
+Étudiant en data chez **Decode**. Je construis des projets de bout en bout : collecte des données, transformation, modélisation, puis tableaux de bord qui répondent à des questions concrètes.
 
-🎯 Je recherche : <!-- stage / alternance en data analyse ou analytics engineering, à partir de … -->
-📫 Me contacter : <!-- [LinkedIn](https://www.linkedin.com/in/ton-profil) · ton.email@exemple.com -->
+<!-- 🎯 Je recherche : stage / alternance en data analyse ou analytics engineering, à partir de … -->
+📫 Me contacter : [LinkedIn](https://www.linkedin.com/in/boubacar-sidiki-dembele-b55069251/)
 
 ## 🛠️ Compétences
 
@@ -24,4 +24,5 @@
 
 ## 🎓 Formation
 
-**Université Toulouse Capitole**, <!-- intitulé du diplôme, années -->
+- **Decode** : formation data, en cours <!-- intitulé et années -->
+- **Université Toulouse Capitole** : parcours précédent
